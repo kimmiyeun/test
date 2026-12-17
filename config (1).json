@@ -1,0 +1,26 @@
+{
+  "office": {
+    "name": "신성부자공인중개사",
+    "ceo": "김미연",
+    "position": "대표 공인중개사",
+    "phone": "042-864-3322",
+    "mobile": "010-3697-7399",
+    "regNo": "30200-2025-00007",
+    "bizNo": "381-17-02604",
+    "address": "대전광역시 유성구 신성로68번길 62 (신성동), 1층",
+    "kakao": "https://open.kakao.com/o/slLhn4fh",
+    "slogan": "",
+    "callMobile": true,
+    "logo": "",
+    "photo": "사본 - 좋은 집, 신성부자 부동산.png"
+  },
+  "area": "유성구",
+  "color": "#1f5fd1",
+  "regions": [
+    {
+      "code": "30200",
+      "name": "대전 유성구"
+    }
+  ],
+  "groups": []
+}
